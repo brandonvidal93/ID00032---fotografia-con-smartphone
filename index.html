@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <title>Fotografía con Smartphone para redes sociales</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Librerias basicas -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+  <!-- LOADER :D -->
+  <script type="text/javascript">
+    $(window).on('load', function(){
+      $('#loader').fadeOut();
+      $('#loader-wrapper').delay(500).fadeOut('slow');
+    });
+  </script>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i|Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+
+  <link href="https://use.fontawesome.com/releases/v5.0.6/css/all.css" rel="stylesheet">
+
+  <link href="css/animate.css" rel="stylesheet">
+  
+  <link href="css/basicos.css" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+  <link href="css/trabajo.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- EN ESTE CONTENEDOR VA EL PRELOADER PARA LA PAGINA -->
+  <div class="container-fluid preloader-1 flexRow" id="loader-wrapper">
+    <div class="row contenido-loader-1" id="loader">
+      <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2 col-md-offset-5 col-lg-offset-5 cajon-imagen-1">
+        <img class="img-responsive imagenCenter imagen-1" src="img/logoanim.gif" alt="">
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid contenido-general-curso">
+    <div class="row">
+      <!--CABECERA DEL DIPLOMADO-->
+      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 header">
+        <div class="row seccion-1">
+          <div class="col-xs-12 col-sm-5 col-md-5 col-lg-5 cajon-texto-1">
+            <div class="row">
+              <div class="col-xs-12">
+                <p class="text-left texto-menu-link">Fotografía con Smartphone para redes sociales</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-xs-4 col-sm-offset-4 col-sm-2 col-md-offset-5 col-lg-offset-5 col-md-1 col-lg-1 cajon-botones-1">
+            <div class="row">
+              <img src="img/logo.png" class="img-responsive imagen-1" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--CUERPO DEL DIPLOMADO/ MENU LATERAL y CONTENIDO-->
+      <div class="col-md-12 col-sm-12 col-xs-12 contenedor">
+        <!--MENU LATERAL-->
+        <!-- MENU FLOTANTE RESPONSIVE -->
+        <div class="row seccion-basicos-1">
+          <div class="col-xs-2 hidden-sm hidden-md hidden-lg menu-flotante-1">
+            <p class="text-center menu-texto-1" id="btnabrirMenuR">
+              <i class="fa fa-bars" aria-hidden="true"></i>
+            </p>
+          </div>
+        </div>
+        <!-- MENU COMPLETO -->
+        <div class="row seccion-basicos-2">
+          <div class="hidden-xs col-sm-4 col-md-3 col-lg-3 menu-lateral-1">
+            <div class="row sub-seccion-1">
+              <!--CABEZA MENU LATERAL-->
+              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cabecera-menu-1">
+                <div class="row" style="display: flex; justify-content: center; align-items: center;">
+                  <div class="col-xs-12 col-sm-8 col-md-9 col-lg-9 cajon-texto-1">
+                    <p class="texto-titulo">Contenidos del curso</p>
+                  </div>
+                  <div class="hidden-xs col-sm-4 col-md-3 col-lg-3 cajon-texto-2" id="guardarMenu">
+                    <p class="text-center iconoInfo">
+                      <span class="fa-stack fa-lg">
+                        <i class="far fa-circle fa-stack-2x"></i>
+                        <i class="fas fa-chevron-left fa-stack-1x" id="iconoGuardar"></i>
+                      </span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row sub-seccion-2">
+              <!--CUERPO MENU LATERAL-->
+              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 temas-menu-lateral-1">
+                <!--INTRODUCCION-->
+                <div class="row seccion-modulo">
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-modulo-1 act moduloSelect" id="introduccion">
+                    <div class="row fila-interna-1">
+                      <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 cajon-icono-1">
+                        <i class="fas fa-chevron-down flechaDespliegue" aria-hidden="true" id="flechasModuloi"></i>
+                      </div>
+                      <div class="col-xs-10 col-sm-10 col-md-10 col-lg-10 cajon-texto-1">
+                        <p class="texto-titulo">INTRODUCCIÓN</p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-2">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-subtitulo"></p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-3">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-contenido-1"><i class="fas fa-align-justify" aria-hidden="true"></i>1 Lección</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-grupo-leccion-1" id="temasModuloi">
+                    <div class="row seccion-leccion seleccionada" id="intro">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 1</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">2 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">¿Qué voy a aprender?</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--MODULO 1-->
+                <div class="row seccion-modulo">
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-modulo-1" id="M1">
+                    <div class="row fila-interna-1">
+                      <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 cajon-icono-1">
+                        <i class="fas fa-chevron-down flechaDespliegue" aria-hidden="true" id="flechasModulo1"></i>
+                      </div>
+                      <div class="col-xs-10 col-sm-10 col-md-10 col-lg-10 cajon-texto-1">
+                        <p class="texto-titulo">MÓDULO 1</p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-2">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-subtitulo">Introducción a las buenas fotografías con Smartphone</p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-3">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-contenido-1"><i class="fas fa-align-justify" aria-hidden="true"></i>3 Lecciones</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-grupo-leccion-1" id="temasModulo1">
+                    <div class="row seccion-leccion" id="m1l1">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 1</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">7 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Contexto</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                    <div class="row seccion-leccion" id="m1l2">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 2</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">8 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Busca inspiración</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                    <div class="row seccion-leccion" id="m1l3">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 3</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">8 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Beneficios de las fotografías con smartphone</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--MODULO 2-->
+                <div class="row seccion-modulo">
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-modulo-1" id="M2">
+                    <div class="row fila-interna-1">
+                      <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 cajon-icono-1">
+                        <i class="fas fa-chevron-down flechaDespliegue" aria-hidden="true" id="flechasModulo2"></i>
+                      </div>
+                      <div class="col-xs-10 col-sm-10 col-md-10 col-lg-10 cajon-texto-1">
+                        <p class="texto-titulo">MÓDULO 2</p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-2">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-subtitulo">Técnicas fotográficas efectivas</p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-3">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-contenido-1"><i class="fas fa-align-justify" aria-hidden="true"></i>3 Lecciones</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-grupo-leccion-1" id="temasModulo2">
+                    <div class="row seccion-leccion" id="m2l1">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 1</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">10 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Define tu propio estilo</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                    <div class="row seccion-leccion" id="m2l2">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 2</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">10 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Composición</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                    <div class="row seccion-leccion" id="m2l3">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 3</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">10 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Tipos de fotografías</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--MODULO 3-->
+                <div class="row seccion-modulo">
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-modulo-1" id="M3">
+                    <div class="row fila-interna-1">
+                      <div class="col-xs-1 col-sm-1 col-md-1 col-lg-1 cajon-icono-1">
+                        <i class="fas fa-chevron-down flechaDespliegue" aria-hidden="true" id="flechasModulo2"></i>
+                      </div>
+                      <div class="col-xs-10 col-sm-10 col-md-10 col-lg-10 cajon-texto-1">
+                        <p class="texto-titulo">MÓDULO 3</p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-2">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-subtitulo">Cómo darle un acabado profesional a tus fotos tomadas con un Smartphone</p>
+                      </div>
+                    </div>
+                    <div class="row fila-interna-3">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                        <p class="texto-contenido-1"><i class="fas fa-align-justify" aria-hidden="true"></i>2 Lecciones</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-grupo-leccion-1" id="temasModulo3">
+                    <div class="row seccion-leccion" id="m3l1">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 1</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">15 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Cómo tener un acabado profesional con tu smartphone</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                    <div class="row seccion-leccion" id="m3l2">
+                      <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 tema-menu tema-leccion-1">
+                        <div class="row fila-interna-1">
+                          <div class="col-xs-7 col-sm-7 col-md-7 col-lg-7 cajon-texto-1">
+                            <p class="texto-contenido-1"><i class="far fa-file" aria-hidden="true"></i>Lección 2</p>
+                          </div>
+                          <div class="col-xs-4 col-sm-4 col-md-4 col-lg-4 cajon-texto-2">
+                            <p class="text-right texto-tiempo">10 Min</p>
+                          </div>
+                        </div>
+                        <div class="row fila-interna-2">
+                          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+                            <p class="texto-nombre-leccion">Herramientas de edición de fotografías</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- LINEA SEPARADORA DE LECCIONES -->
+                    <div class="row separador">
+                      <div class="col-xs-11 col-sm-11 col-md-11 col-lg-11 linea-separador">
+                        <hr>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row sub-seccion-3">
+              <!-- MENU LATERAL ICONOS -->
+              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 iconosMenuLateral">
+                <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 min-Introduccion">
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-intro">
+                    <i class="fas fa-info" aria-hidden="true"></i>
+                  </p>
+                </div>
+                <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 min-Modulo">
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Modulo">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                </div>
+                <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 min-Modulo">
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Modulo">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                </div>
+                <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 min-Modulo">
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Modulo">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                  <i class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center min-linea" aria-hidden="true">|</i>
+                  <p class="col-xs-12 col-sm-12 col-md-12 col-lg-12 text-center icono-min-Leccion">
+                    <i class="far fa-circle" aria-hidden="true"></i>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xs-12 col-sm-8 col-md-9 col-lg-9 contenido-principal-1" id="contenidoCurso">
+           <!-- CONTENIDO INSERTADO POR FUNCION-JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Librerias basicas -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+
+  <script src="js/funcion.js"></script>
+</body>
+
+</html>
+<!--
+  ID: 00032
+  Nombre Proyecto: Fotografía con Smartphone para redes sociales
+  Area:
+  Programador/es: Brandon Vidal
+  Diseñador: Bibiana Alvarez
+  Instruccional: Alejandra Otalvaro
+  Fecha Inicio: 09-05-2018
+-->

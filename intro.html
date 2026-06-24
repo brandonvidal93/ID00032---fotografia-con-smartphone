@@ -1,0 +1,71 @@
+<div class="container-fluid animated fadeIn intro">
+  <div class="row cabecera-leccion mgBot4">
+    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+      <div class="row seccion-1">
+        <div class="col-xs-12 col-sm-12 col-md-3 col-lg-3 cajon-imagen-1">
+          <img class="img-responsive imagenCenter imagen-1" src="img/intro/portada-2.png" alt="portada">
+        </div>
+        <div class="col-xs-12 col-sm-12 col-md-9 col-lg-9 cajon-texto-complejo-1 pdBot2">
+          <div class="row fila-cajon-texto-1">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+              <h1 class="texto-titulo-1">F</h1><img class="img-responsive imagen-1" src="img/intro/corazon-1.svg" alt="o"><h1 class="texto-titulo-1">tografía</h1>
+            </div>
+          </div>
+          <div class="row fila-cajon-texto-1">
+            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+              <h1 class="texto-titulo-2">con Smartphone para redes sociales</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row contenido-1">
+    <div class="col-xs-12 col-sm-12 col-md-10 col-lg-10 col-md-offset-1 col-lg-offset-1">
+      <div class="row seccion-1 mgBot3">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+          <h3 class="texto-titulo-1 text-center">¡Bienvenido!</h3>
+        </div>
+      </div>
+
+      <div class="row seccion-2">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-video-1">
+          <div class="embed-responsive embed-responsive-16by9">
+            <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/G6veUoKJ2Eo?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid">
+  <div class="row pie-pagina-1">
+    <div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 boton-siguiente-1" id="botonSiguiente1">
+      <div class="row seccion-1">
+        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 cajon-texto-1">
+          <h4 class="text-center texto-contenido-1">
+						Sigue aprendiendo
+					</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="text/javascript">
+/*Funcion para avanzar a la siguiente leccion*/
+
+/*CON ESTA VARIABLE SE ENVIA EL NOMBRE DEL ARCHIVO DE LA SIGUIENTE LECCION*/
+var siguienteLeccion = 'm1l1';
+$('#botonSiguiente1').click(function() {
+  if ($(window).width() >= 768) {
+    /*CARGA INMEDIATAMENTE LA LECCION QUE SIGUE*/
+    cargarLeccion(siguienteLeccion);
+  } else {
+    /*SI LA MEDIDA ES MENOR CARGA LA ANIMACION DEL BOTON Y PASA A LA LECCION*/
+    setTimeout(function() {
+      cargarLeccion(siguienteLeccion);
+    }, 800);
+  }
+});
+</script>
